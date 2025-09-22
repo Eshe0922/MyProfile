@@ -1,0 +1,442 @@
+/* 全局样式 */
+:root {
+    --bg-color: #121212;
+    --card-bg-color: #1e1e1e;
+    --text-color: #e0e0e0;
+    --accent-color: #00b7ff;
+    --secondary-accent: #ff00aa;
+    --link-color: #4da6ff;
+    --border-color: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'IBM Plex Mono', 'Courier New', 'Courier', monospace;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* 发表论文和技术报告样式 */
+.publications, .technical-reports, .honors, .internships, .education {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.publication-item {
+    margin-bottom: 20px;
+}
+
+.badge {
+    background-color: #3498db;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.publication-item {
+    display: flex;
+    margin-bottom: 40px;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.pub-image {
+    flex: 0 0 200px;
+}
+
+.pub-info {
+    flex: 1;
+}
+
+.teaser-image {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.pub-title {
+    font-size: 12px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #e6d4ff;
+}
+
+.authors, .venue {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+.abstract {
+    margin: 10px 0;
+    font-size: 12px;
+    /* color: #555; */
+}
+
+.pub-links {
+    margin-top: 15px;
+    display: flex;            /* 1. 启用 Flexbox 布局 */
+    justify-content: flex-end; /* 2. 让所有子元素（按钮）在主轴（水平方向）上靠右对齐 */
+    gap: 10px;                /* (可选，推荐) 使用 gap 替代 margin-right 来控制间距 */
+}
+.pub-button {
+    display: inline-block; /* 在Flexbox中，这个属性不再是必须的，但保留也无妨 */
+    padding: 6px 12px;
+    /* margin-right: 10px; */ /* 使用了 gap 后，这个可以移除，避免最后一个按钮也有右边距 */
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.paper-btn {
+    background-color: #555555; 
+    color: white;
+}
+
+.code-btn {
+    background-color: #555555; 
+    color: white;
+}
+
+.pub-button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.awards-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.awards-list li {
+    margin-bottom: 8px;
+}
+
+.experience-item, .education-item {
+    margin-bottom: 15px;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+/* 个人信息区样式 */
+.profile {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profile-left {
+    flex: 0 0 250px;
+    text-align: center;
+    margin-right: 2rem;
+    margin-left: 5rem;  
+}
+
+.chinese-name {
+    font-size: 25px;
+    margin-top: -10px;
+    color: #FFFFFF;
+}
+
+.profile-right {
+    flex: 1;
+    margin-right: 12rem;
+    margin-left: 4rem; 
+}
+
+.avatar-container {
+    margin-bottom: 1.5rem;
+}
+
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid transparent;
+    background: linear-gradient(var(--bg-color), var(--bg-color)) padding-box,
+                linear-gradient(to right, var(--accent-color), var(--secondary-accent)) border-box;
+    box-shadow: 0 0 15px rgba(0, 183, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 183, 255, 0.5);
+}
+
+.name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, var(--accent-color), var(--secondary-accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+    transform: translateY(-3px);
+}
+
+/* 章节通用样式 */
+section:not(.profile) {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-left: 3px solid var(--accent-color);
+}
+
+.section-title {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    color: var(--accent-color);
+}
+
+/* 关于我部分 */
+
+.about-content p {
+    margin-bottom: 1rem;
+    font-size: 16px;
+}
+
+/* 发表论文和技术报告共用样式 */
+.publication-item {
+    display: flex;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.publication-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.publication-image {
+    flex: 0 0 200px;
+    margin-right: 1.5rem;
+}
+
+.publication-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease;
+}
+
+.publication-image img:hover {
+    transform: scale(1.03);
+}
+
+.publication-info {
+    flex: 1;
+}
+
+.publication-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+}
+
+.authors {
+    margin-bottom: 0.5rem;
+}
+
+.venue {
+    color: #aaaaaa;
+    margin-bottom: 0.8rem;
+}
+
+.publication-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background-color: #2a2a2a;
+    color: var(--text-color);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--accent-color);
+    color: #000;
+    transform: translateY(-2px);
+}
+
+/* 荣誉与奖项部分 */
+.awards-list {
+    list-style-position: inside;
+    padding-left: 1rem;
+}
+
+.awards-list li {
+    margin-bottom: 0.8rem;
+    position: relative;
+    padding-left: 1rem;
+    font-size: 16px;
+}
+
+.awards-list li::before {
+    content: "▹";
+    position: absolute;
+    left: -1rem;
+    color: var(--accent-color);
+}
+
+/* 实习经历和教育背景共用样式 */
+.experience-item, .education-item {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.experience-item:last-child, .education-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.experience-description, .education-description {
+    margin-top: 0.5rem;
+    font-size: 16px;
+    color: #bbbbbb;
+}
+
+/* 页脚样式 */
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    color: #888888;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .publication-item {
+        flex-direction: column;
+    }
+    
+    .publication-image {
+        margin-right: 0;
+        margin-bottom: 1rem;
+        flex: 0 0 auto;
+    }
+    
+    .social-links {
+        gap: 1rem;
+    }
+    
+    .publication-links {
+        gap: 0.5rem;
+    }
+    
+    .button {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .name {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 1rem 0.5rem;
+    }
+    
+    section {
+        padding: 1.5rem 1rem;
+    }
+    
+    .avatar {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .name {
+        font-size: 1.8rem;
+    }
+    
+    .publication-title {
+        font-size: 1.2rem;
+    }
+}

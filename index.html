@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xinchen Wang - About Me</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <!-- Metadata -->
+    <meta name="permalink" content="/" />
+    <meta name="title" content="About Me" />
+    <meta name="author_profile" content="true" />
+    <meta name="redirect_from" content="/about/, /about.html" />
+</head>
+<body>
+    <!-- 个人信息区 -->
+    <section class="profile">
+        <div class="profile-left">
+            <div class="avatar-container">
+                <img src="work_pictures/profile.jpg" alt="Profile Picture" class="avatar">
+            </div>
+            <h1 class="name">Xinchen Wang</h1>
+            <h2 class="chinese-name">王欣辰</h2>
+            <div class="social-links">
+                <a href="https://scholar.google.com/citations?user=QG5jMcYAAAAJ&hl=zh-CN" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+                <a href="mailto:200111115@stu.hit.edu.cn" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://orcid.org/my-orcid?orcid=0009-0007-8915-6392" title="ORCID"><i class="ai ai-orcid"></i></a>
+                <a href="https://github.com/Eshe0922" title="GitHub"><i class="fab fa-github"></i></a>
+                <!-- <a href="javascript:void(0);" title="WeChat ID: 19962657570"><i class="fab fa-weixin"></i></a> -->
+            </div>
+        </div>
+        
+        <div class="profile-right">
+            <div class="about-content">
+                <br><br>
+
+                <p>I am a master's student in the School of Computer Science and Technology at Harbin Institute of Technology, Shenzhen. I have the privilege of being advised by Prof. <a href="https://cuiyungao.github.io/">Cuiyun Gao</a>. I received my Bachelor's degree from Harbin Institute of Technology, Shenzhen. My research interests primarily focus on Artificial Intelligence for Software Engineering (AI4SE) and Code Intelligence.
+                <br><br>
+                I welcome any communication, so feel free to reach out! You can contact me via email at 200111115@stu.hit.edu.cn or on WeChat at gghhzzxhkazz22.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <h2 class="section-title publications-title">📝 Publications</h2>
+    <div class="container">
+        <section class="publications">
+            
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/Repo2Run.png" alt="Repo2Run" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">[CCF-A] Repo2Run: Automated Building Executable Environment for Code Repository at Scale</h3>
+                    <!-- <p class="authors"><strong><em>Xinchen Wang</em></strong>, Pengfei Gao, Xiangxin Meng, Chao Peng, Ruida Hu, Yun Lin, Cuiyun Gao*.</p> -->
+                    <p class="venue"><em>Annual Conference on Neural Information Processing Systems (NeurIPS'25)</em></p>
+                    <p class="abstract">We introduce Repo2Run, the first LLM-based agent aiming at automating the building of executable test environments for any repositories at scale. Specifically, given a code repository, Repo2Run iteratively builds the Docker image, runs unit tests based on the feedback of the building, and synthesizes the Dockerfile until the entire pipeline is executed successfully.
+                    <br><br>🏆 <strong>Spotlight Paper</strong> 
+                    </p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2502.13681" class="pub-button paper-btn">Paper</a>
+                        <a href="https://github.com/bytedance/Repo2Run" class="pub-button code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/CodeVisionary.png" alt="CodeVisionary" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">[CCF-A] An Agent-based Evaluation Framework for Complex Code Generation</h3>
+                    <!-- <p class="authors"><strong><em>Xinchen Wang</em></strong>, Pengfei Gao, Xiangxin Meng, Chao Peng, Ruida Hu, Yun Lin, Cuiyun Gao*.</p> -->
+                    <p class="venue"><em>The IEEE/ACM International Conference on Automated Software Engineering (ASE'25).</em></p>
+                    <p class="abstract">We propose CodeVisionary, the first agent-based evaluation framework for complex code generation. CodeVisionary consists of two stages: (1) Requirement-guided multi-dimensional context distillation stage, which first formulates a detailed evaluation plan by decomposing task requirements, and then stepwise collects multi-dimensional contextual information for each requirement. (2) Fine-grained scoring and summarization stage, which defines self-directed and negotiation-based actions, allowing multiple judges to comprehend complex code from fine-grained and diverse viewpoints, and reach a consensus through discussion. A comprehensive evaluation report is also generated for enhanced explainability.
+                    <br><br>🏆 <strong>Directly Accepted Without Revision (9.9%)</strong> 
+                    </p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2504.13472" class="pub-button paper-btn">Paper</a>
+                        <!-- <a href="https://github.com/bytedance/Repo2Run" class="pub-button code-btn">Code</a> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Publication Item 1 -->
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/AEGIS.png" alt="AEGIS" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">[CCF-A] AEGIS: An Agent-based Framework for Bug Reproduction from Issue Descriptions</h3>
+                    <p class="authors"><strong><em>Xinchen Wang</em></strong>, Pengfei Gao, Xiangxin Meng, Chao Peng, Ruida Hu, Yun Lin, Cuiyun Gao*.</p>
+                    <p class="venue"><em>The ACM International Conference on the Foundations of Software Engineering (FSE'25), Industry Track.</em></p>
+                    <p class="abstract">We propose an automated bug reproduction script generation framework named AEGIS. AEGIS consists of two main modules: (1) Bug-related context summarization module, aiming at condensing the retrieved information into structural context through further reranking and summarization. (2) Finite state machine (FSM)-guided script generation module, which aims at guiding the script modification process with proposed FSM which contains predefined modification rules.</p>
+                    <div class="pub-links">
+                        <a href="https://dl.acm.org/doi/10.1145/3696630.3728557" class="pub-button paper-btn">Paper</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Publication Item 2 -->
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/CodeRepoQA.png" alt="CodeRepoQA" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">[CCF-A] Understanding Large Language Model Performance in Software Engineering: A Large-scale Question Answering Benchmark</h3>
+                    <p class="authors">Ruida Hu, Chao Peng, Jingyi Ren, Bo Jiang, Xiangxin Meng, Qinyun Wu, Pengfei Gao, <strong><em>Xinchen Wang</em></strong>, Cuiyun Gao*.</p>
+                    <p class="venue"><em>The International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR'25).</em></p>
+                    <p class="abstract">We introduce CodeRepoQA, a large-scale benchmark specifically designed for evaluating repository-level question-answering capabilities in the field of software engineering. CodeRepoQA is a multi-turn question-answering benchmark with 585,687 entries. It covers a diverse array of software engineering scenarios, with an average of 6.62 dialogue turns per entry.</p>
+                    <div class="pub-links">
+                        <a href="https://dl.acm.org/doi/10.1145/3726302.3730262" class="pub-button paper-btn">Paper</a>
+                        <a href="https://github.com/kinesiatricssxilm14/CodeRepoQA" class="pub-button code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Publication Item 3 -->
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/ReposVul.png" alt="ReposVul" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">[CCF-A] ReposVul: A Repository-Level High-Quality Vulnerability Dataset</h3>
+                    <p class="authors"><strong><em>Xinchen Wang</em></strong>, Ruida Hu, Cuiyun Gao*, Xin-Cheng Wen, Yujia Chen, Qing Liao.</p>
+                    <p class="venue"><em>The IEEE/ACM International Conference on Software Engineering (ICSE'24), Industry Challenge Track.</em></p>
+                    <p class="abstract">We propose an automated data collection framework and construct the first repository-level high-quality vulnerability dataset named ReposVul. The proposed framework mainly contains three modules: (1) A vulnerability untangling module, aiming at distinguishing vulnerability-fixing related code changes from tangled patches. (2) A multi-granularity dependency extraction module, aiming at capturing the inter-procedural call relationships of vulnerabilities. (3) A trace-based filtering module, aiming at filtering the outdated patches.
+                    <br><br>🏆 <strong>Best Paper Award of the Track</strong> 
+                    </p>
+                    <div class="pub-links">
+                        <a href="https://dl.acm.org/doi/10.1145/3639478.3647634" class="pub-button paper-btn">Paper</a>
+                        <a href="https://github.com/Eshe0922/ReposVul" class="pub-button code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Publication Item 4 -->
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/PILOT.png" alt="PILOT" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">[CCF-A] When Less is Enough: Positive and Unlabeled Learning Model for Vulnerability Detection</h3>
+                    <p class="authors">Xin-Cheng Wen, <strong><em>Xinchen Wang</em></strong>, Cuiyun Gao*, Shaohua Wang, Yang Liu, Zhaoquan Gu.</p>
+                    <p class="venue"><em>The IEEE/ACM International Conference on Automated Software Engineering (ASE'23).</em></p>
+                    <p class="abstract">We propose a novel model named PILOT for vulnerability detection.  It mainly contains two modules: (1) A distance-aware label selection module, aiming at generating pseudo-labels for selected unlabeled data, which involves the inter-class distance prototype and progressive fine-tuning; (2) A mixed-supervision representation learning module to further alleviate the influence of noise and enhance the discrimination of representations.</p>
+                    <div class="pub-links">
+                        <a href="https://dl.acm.org/doi/10.1109/ASE56229.2023.00144" class="pub-button paper-btn">Paper</a>
+                        <a href="https://github.com/Eshe0922/PILOT" class="pub-button code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 技术报告 (Technical Reports) -->
+    <h2 class="section-title">📜 Technical Reports</h2>
+    <div class="container">
+        <section class="technical-reports">
+            
+            <!-- Technical Report Item 2 -->
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/TraeAgent.png" alt="TraeAgent" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling</h3>
+                    <p class="authors">Trae Research Team: Pengfei Gao, Zhao Tian, Xiangxin Meng, <strong><em>Xinchen Wang</em></strong>, Ruida Hu, Yuanan Xiao, Yizhou Liu, Zhao Zhang, Junjie Chen, Cuiyun Gao, Yun Lin, Yingfei Xiong, Chao Peng, Xia Liu.</p>
+                    <!-- <p class="venue"><em>arXiv preprint</em></p> -->
+                    <p class="abstract">We propose Trae Agent, the first agent-based ensemble reasoning approach for repository-level issue resolution. Trae Agent formulates our goal as an optimal solution search problem and addresses two key challenges, i.e., large ensemble spaces and repository-level understanding, through modular agents for generation, pruning, and selection. We conduct extensive experiments using three leading LLMs on the widely-adopted SWE-bench benchmark, comparing Trae Agent against four state-of-the-art ensemble reasoning techniques.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2507.23370" class="pub-button paper-btn">Paper</a>
+                        <a href="https://github.com/bytedance/trae-agent" class="pub-button code-btn">Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Report Item 1 -->
+            <div class="publication-item">
+                <div class="pub-image">
+                    <img src="./work_pictures/MarscodeAgent.png" alt="MarscodeAgent" class="teaser-image">
+                </div>
+                <div class="pub-info">
+                    <h3 class="pub-title">Marscode agent: AI-native automated bug fixing</h3>
+                    <p class="authors">Yizhou Liu, Pengfei Gao, <strong><em>Xinchen Wang</em></strong>, Jie Liu, Yexuan Shi, Zhao Zhang, Chao Peng.</p>
+                    <!-- <p class="venue"><em>arXiv preprint</em></p> -->
+                    <p class="abstract">Recent advances in large language models (LLMs) have shown significant potential to automate various software development tasks, including code completion, test generation, and bug fixing. However, the application of LLMs for automated bug fixing remains challenging due to the complexity and diversity of real-world software systems. In this paper, we introduce MarsCode Agent, a novel framework that leverages LLMs to automatically identify and repair bugs in software code. MarsCode Agent combines the power of LLMs with advanced code analysis techniques to accurately localize faults and generate patches. Our approach follows a systematic process of planning, bug reproduction, fault localization, candidate patch generation, and validation to ensure high-quality bug fixes. We evaluated MarsCode Agent on SWE-bench, a comprehensive benchmark of real-world software projects, and our results show that MarsCode Agent achieves a high success rate in bug fixing compared to most of the existing automated approaches.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/abs/2409.00899" class="pub-button paper-btn">Paper</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 荣誉与奖项 (Honors and Awards) -->
+    <h2 class="section-title">🏆 Honors and Awards</h2>
+    <div class="container">
+        <section class="honors">
+            <ul class="awards-list">
+                <li><strong>National Scholarship (国家奖学金)</strong></li>
+                <li><strong>Fang Binxing Scholarship (方滨兴奖学金)</strong></li>
+                <li><strong>Gongjin Scholarship (共进企业奖学金)</strong></li>
+                <li>Master's Academic Special Scholarship of HIT ×3 (硕士学业特等奖学金，最高级别)</li>
+                <li>Bachelor's First-Class Academic Scholarship of HIT ×3 (学士学业一等奖学金，最高级别)</li>
+                <li>Member of the Model Student Database of HIT (哈尔滨工业大学榜样库成员)</li>
+                <li>Outstanding Graduate of HIT (哈尔滨工业大学优秀毕业生)</li>
+                <li>Outstanding Student & League Member of HIT ×3 (哈尔滨工业大学优秀学生)</li>
+                <li>First Prize in National College Student Mathematics Competition (全国大学生数学竞赛省级一等奖)</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- 实习经历 (Internships) -->
+    <h2 class="section-title">💻 Internships</h2>
+    <div class="container">
+        <section class="internships">
+            <div class="experience-item">
+                <p><em>2024.06 - now</em>, <strong>Trae Research</strong>, ByteDance, China. Working with <a href="https://chao-peng.github.io/">Chao Peng</a> and <a href="https://cumt-gpf.github.io/">Pengfei Gao</a>.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- 教育背景 (Educations) -->
+    <h2 class="section-title">📖 Educations</h2>
+    <div class="container">
+        <section class="education">
+            <div class="education-item">
+                <p><em>2024.09 – now</em>, M.Eng. in Computer Science and Technology, <strong>Harbin Institute of Technology, Shenzhen</strong></p>
+            </div>
+            <div class="education-item">
+                <p><em>2020.09 – 2024.06</em>, B.Eng. in Computer Science and Technology, <strong>Harbin Institute of Technology, Shenzhen</strong></p>
+            </div>
+        </section>
+    
+        <!-- Visitor Map -->
+        <div style="width:400px; height:400px; margin: 100px auto 0 auto;">
+            <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=q2JzOPhOKNVDTcWqhjuK31MXWoRvASR8nNMnhDoqRXo"></script>
+        </div>
+        
+        <!-- Footer -->
+        <footer>
+            <p>© 2024 Xinchen Wang. All rights reserved.</p>
+            <p>Last updated: August 2024</p>
+        </footer>
+    </div>
+
+    <!-- Academic Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+</body>
+</html>
